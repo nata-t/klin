@@ -31,7 +31,7 @@
         "rule": "overused-font",
         "value": "geist",
         "createdAt": "2026-10-20T07:26:13.232Z",
-        "reason": "Claude: Geist/Geist Mono are klin's existing brand faces (brand/src/preview.html, website); the concepts page matches them on purpose"
+        "reason": "Geist/Geist Mono are klin's existing brand faces (brand/src/preview.html, website); the concepts page matches them on purpose"
       },
       {
         "rule": "low-contrast",
@@ -40,7 +40,7 @@
           "concepts/src/preview.html"
         ],
         "createdAt": "2026-10-20T07:26:13.244Z",
-        "reason": "Claude: static detector assumes a white ground; the page is dark (#121212). Rendered-page check of every visible text node found no pair under 4.5:1"
+        "reason": "static detector assumes a white ground; the page is dark (#121212). Rendered-page check of every visible text node found no pair under 4.5:1"
       }
     ]
   }
